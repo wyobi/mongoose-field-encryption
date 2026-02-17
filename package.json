@@ -1,6 +1,6 @@
 {
   "name": "mongoose-field-encryption",
-  "version": "7.0.1",
+  "version": "7.0.2",
   "description": "A simple symmetric encryption plugin for individual fields. Dependency free, only mongoose peer dependency.",
   "main": "lib/mongoose-field-encryption.js",
   "types": "lib/mongoose-field-encryption.d.ts",
@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/wheresvic/mongoose-field-encryption"
+    "url": "https://github.com/wyobi/mongoose-field-encryption"
   },
   "keywords": [
     "mongoose",
@@ -40,7 +40,7 @@
   "contributors": [],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/victorparmar/mongoose-field-encryption/issues"
+    "url": "https://github.com/wyobi/mongoose-field-encryption/issues"
   },
   "peerDependencies": {
     "mongoose": ">=7.4.0"
